@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casamento - WB ELEGANCE</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">WB ELEGANCE</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <div class="container mt-5">
+    <h2>Casamento</h2>
+    <p>Preço: R$ 3.000</p>
+    <p>Detalhes: Tempo de preparação 3 meses, atendimento de segunda a sábado, horário 9h às 18h.</p>
+
+
+    <div class="row mb-4">
+      <div class="col-md-6">
+        <img src="imagens/casamento1.jpg" class="img-fluid rounded" alt="Imagem 1">
+      </div>
+      <div class="col-md-6">
+        <img src="imagens/casamento2.jpg" class="img-fluid rounded" alt="Imagem 2">
+      </div>
+    </div>
+
+
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orcamentoModal">
+      Solicitar Orçamento
+    </button>
+
+
+    <div class="modal fade" id="orcamentoModal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Orçamento - Casamento</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label>Nome</label>
+                <input type="text" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label>E-mail</label>
+                <input type="email" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label>Telefone</label>
+                <input type="text" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label>Endereço</label>
+                <input type="text" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label>Cidade</label>
+                <input type="text" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label>UF</label>
+                <input type="text" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label>Data desejada</label>
+                <input type="date" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label>Observações</label>
+                <textarea class="form-control"></textarea>
+              </div>
+              <button type="submit" class="btn btn-success">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <a href="index.html" class="btn btn-secondary">Voltar à Página Principal</a>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

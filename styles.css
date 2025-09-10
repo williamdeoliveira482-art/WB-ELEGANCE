@@ -1,0 +1,24 @@
+<style>
+  body.modo-escuro {
+    background-color: #121212;
+    color: #ffffff;
+  }
+
+  body.modo-escuro .navbar {
+    background-color: #1f1f1f !important;
+  }
+
+  body.modo-escuro .card, body.modo-escuro .carousel-caption {
+    background-color: rgba(0,0,0,0.6);
+    color: #fff;
+  }
+
+  body.modo-escuro .btn-outline-dark {
+    color: #fff;
+    border-color: #fff;
+  }
+
+  body.modo-escuro a {
+    color: #bb86fc;
+  }
+</style>
